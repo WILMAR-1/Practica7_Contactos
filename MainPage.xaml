@@ -1,0 +1,221 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Practica7_Contactos.MainPage"
+             xmlns:vm="clr-namespace:Practica7_Contactos.ViewModels"
+             Title="Mis Contactos"
+             BackgroundColor="White">
+
+    <ContentPage.BindingContext>
+        <vm:ContactosViewModel/>
+    </ContentPage.BindingContext>
+
+    <Grid>
+        <!-- Fondo decorativo - patron de puntos en X con gradiente negro a gris -->
+        <Grid Opacity="0.15" InputTransparent="True">
+            <!-- Esquina superior izquierda - NEGRO fuerte -->
+            <BoxView Color="#000" WidthRequest="14" HeightRequest="14" CornerRadius="7"
+                     HorizontalOptions="Start" VerticalOptions="Start" Margin="8,15,0,0"/>
+            <BoxView Color="#000" WidthRequest="10" HeightRequest="10" CornerRadius="5"
+                     HorizontalOptions="Start" VerticalOptions="Start" Margin="25,8,0,0"/>
+            <BoxView Color="#111" WidthRequest="12" HeightRequest="12" CornerRadius="6"
+                     HorizontalOptions="Start" VerticalOptions="Start" Margin="15,35,0,0"/>
+            <BoxView Color="#000" WidthRequest="8" HeightRequest="8" CornerRadius="4"
+                     HorizontalOptions="Start" VerticalOptions="Start" Margin="40,25,0,0"/>
+
+            <!-- Diagonal sup-izq a centro - degradando -->
+            <BoxView Color="#1a1a1a" WidthRequest="11" HeightRequest="11" CornerRadius="5.5"
+                     HorizontalOptions="Start" VerticalOptions="Start" Margin="55,55,0,0"/>
+            <BoxView Color="#2a2a2a" WidthRequest="9" HeightRequest="9" CornerRadius="4.5"
+                     HorizontalOptions="Start" VerticalOptions="Start" Margin="80,80,0,0"/>
+            <BoxView Color="#3a3a3a" WidthRequest="8" HeightRequest="8" CornerRadius="4"
+                     HorizontalOptions="Start" VerticalOptions="Start" Margin="105,110,0,0"/>
+            <BoxView Color="#555" WidthRequest="6" HeightRequest="6" CornerRadius="3"
+                     HorizontalOptions="Start" VerticalOptions="Start" Margin="135,145,0,0"/>
+            <BoxView Color="#777" WidthRequest="5" HeightRequest="5" CornerRadius="2.5"
+                     HorizontalOptions="Start" VerticalOptions="Start" Margin="160,180,0,0"/>
+            <BoxView Color="#999" WidthRequest="4" HeightRequest="4" CornerRadius="2"
+                     HorizontalOptions="Start" VerticalOptions="Start" Margin="185,215,0,0"/>
+
+            <!-- Esquina superior derecha - NEGRO fuerte -->
+            <BoxView Color="#000" WidthRequest="14" HeightRequest="14" CornerRadius="7"
+                     HorizontalOptions="End" VerticalOptions="Start" Margin="0,15,8,0"/>
+            <BoxView Color="#000" WidthRequest="10" HeightRequest="10" CornerRadius="5"
+                     HorizontalOptions="End" VerticalOptions="Start" Margin="0,8,25,0"/>
+            <BoxView Color="#111" WidthRequest="12" HeightRequest="12" CornerRadius="6"
+                     HorizontalOptions="End" VerticalOptions="Start" Margin="0,35,15,0"/>
+            <BoxView Color="#000" WidthRequest="8" HeightRequest="8" CornerRadius="4"
+                     HorizontalOptions="End" VerticalOptions="Start" Margin="0,25,40,0"/>
+
+            <!-- Diagonal sup-der a centro -->
+            <BoxView Color="#1a1a1a" WidthRequest="11" HeightRequest="11" CornerRadius="5.5"
+                     HorizontalOptions="End" VerticalOptions="Start" Margin="0,55,55,0"/>
+            <BoxView Color="#2a2a2a" WidthRequest="9" HeightRequest="9" CornerRadius="4.5"
+                     HorizontalOptions="End" VerticalOptions="Start" Margin="0,80,80,0"/>
+            <BoxView Color="#3a3a3a" WidthRequest="8" HeightRequest="8" CornerRadius="4"
+                     HorizontalOptions="End" VerticalOptions="Start" Margin="0,110,105,0"/>
+            <BoxView Color="#555" WidthRequest="6" HeightRequest="6" CornerRadius="3"
+                     HorizontalOptions="End" VerticalOptions="Start" Margin="0,145,135,0"/>
+            <BoxView Color="#777" WidthRequest="5" HeightRequest="5" CornerRadius="2.5"
+                     HorizontalOptions="End" VerticalOptions="Start" Margin="0,180,160,0"/>
+            <BoxView Color="#999" WidthRequest="4" HeightRequest="4" CornerRadius="2"
+                     HorizontalOptions="End" VerticalOptions="Start" Margin="0,215,185,0"/>
+
+            <!-- Esquina inferior izquierda - NEGRO fuerte -->
+            <BoxView Color="#000" WidthRequest="14" HeightRequest="14" CornerRadius="7"
+                     HorizontalOptions="Start" VerticalOptions="End" Margin="8,0,0,15"/>
+            <BoxView Color="#000" WidthRequest="10" HeightRequest="10" CornerRadius="5"
+                     HorizontalOptions="Start" VerticalOptions="End" Margin="25,0,0,8"/>
+            <BoxView Color="#111" WidthRequest="12" HeightRequest="12" CornerRadius="6"
+                     HorizontalOptions="Start" VerticalOptions="End" Margin="15,0,0,35"/>
+            <BoxView Color="#000" WidthRequest="8" HeightRequest="8" CornerRadius="4"
+                     HorizontalOptions="Start" VerticalOptions="End" Margin="40,0,0,25"/>
+
+            <!-- Diagonal inf-izq a centro -->
+            <BoxView Color="#1a1a1a" WidthRequest="11" HeightRequest="11" CornerRadius="5.5"
+                     HorizontalOptions="Start" VerticalOptions="End" Margin="55,0,0,55"/>
+            <BoxView Color="#2a2a2a" WidthRequest="9" HeightRequest="9" CornerRadius="4.5"
+                     HorizontalOptions="Start" VerticalOptions="End" Margin="80,0,0,80"/>
+            <BoxView Color="#3a3a3a" WidthRequest="8" HeightRequest="8" CornerRadius="4"
+                     HorizontalOptions="Start" VerticalOptions="End" Margin="105,0,0,110"/>
+            <BoxView Color="#555" WidthRequest="6" HeightRequest="6" CornerRadius="3"
+                     HorizontalOptions="Start" VerticalOptions="End" Margin="135,0,0,145"/>
+
+            <!-- Esquina inferior derecha - NEGRO fuerte -->
+            <BoxView Color="#000" WidthRequest="14" HeightRequest="14" CornerRadius="7"
+                     HorizontalOptions="End" VerticalOptions="End" Margin="0,0,8,15"/>
+            <BoxView Color="#000" WidthRequest="10" HeightRequest="10" CornerRadius="5"
+                     HorizontalOptions="End" VerticalOptions="End" Margin="0,0,25,8"/>
+            <BoxView Color="#111" WidthRequest="12" HeightRequest="12" CornerRadius="6"
+                     HorizontalOptions="End" VerticalOptions="End" Margin="0,0,15,35"/>
+            <BoxView Color="#000" WidthRequest="8" HeightRequest="8" CornerRadius="4"
+                     HorizontalOptions="End" VerticalOptions="End" Margin="0,0,40,25"/>
+
+            <!-- Diagonal inf-der a centro -->
+            <BoxView Color="#1a1a1a" WidthRequest="11" HeightRequest="11" CornerRadius="5.5"
+                     HorizontalOptions="End" VerticalOptions="End" Margin="0,0,55,55"/>
+            <BoxView Color="#2a2a2a" WidthRequest="9" HeightRequest="9" CornerRadius="4.5"
+                     HorizontalOptions="End" VerticalOptions="End" Margin="0,0,80,80"/>
+            <BoxView Color="#3a3a3a" WidthRequest="8" HeightRequest="8" CornerRadius="4"
+                     HorizontalOptions="End" VerticalOptions="End" Margin="0,0,105,110"/>
+            <BoxView Color="#555" WidthRequest="6" HeightRequest="6" CornerRadius="3"
+                     HorizontalOptions="End" VerticalOptions="End" Margin="0,0,135,145"/>
+
+            <!-- Puntos sueltos extra en las esquinas -->
+            <BoxView Color="#000" WidthRequest="6" HeightRequest="6" CornerRadius="3"
+                     HorizontalOptions="Start" VerticalOptions="Start" Margin="3,50,0,0"/>
+            <BoxView Color="#000" WidthRequest="5" HeightRequest="5" CornerRadius="2.5"
+                     HorizontalOptions="End" VerticalOptions="Start" Margin="0,48,5,0"/>
+            <BoxView Color="#222" WidthRequest="7" HeightRequest="7" CornerRadius="3.5"
+                     HorizontalOptions="Start" VerticalOptions="Start" Margin="48,3,0,0"/>
+            <BoxView Color="#222" WidthRequest="7" HeightRequest="7" CornerRadius="3.5"
+                     HorizontalOptions="End" VerticalOptions="Start" Margin="0,3,48,0"/>
+        </Grid>
+
+        <!-- Contenido principal -->
+        <StackLayout Padding="20" Spacing="15">
+
+            <!-- Titulo -->
+            <Label Text="Agenda de Contactos"
+                   FontSize="26"
+                   FontAttributes="Bold"
+                   TextColor="#1a1a1a"
+                   HorizontalOptions="Center"/>
+            <Label Text="V-2026-C-1-2422-2887-TDS-011"
+                   FontSize="11"
+                   TextColor="#999"
+                   HorizontalOptions="Center"
+                   Margin="0,-10,0,0"/>
+
+            <!-- Buscador -->
+            <Border BackgroundColor="#f5f5f5"
+                    StrokeShape="RoundRectangle 12"
+                    Stroke="#d0d0d0"
+                    StrokeThickness="1"
+                    Padding="12,4">
+                <Entry Placeholder="Buscar por nombre, telefono o email..."
+                       PlaceholderColor="#aaa"
+                       Text="{Binding TextoBusqueda, Mode=TwoWay}"
+                       TextColor="#1a1a1a"
+                       FontSize="15"
+                       BackgroundColor="Transparent"/>
+            </Border>
+
+            <!-- Boton agregar -->
+            <Button Text="+ Agregar Contacto"
+                    Command="{Binding AgregarContactoCommand}"
+                    BackgroundColor="#1a1a1a"
+                    TextColor="White"
+                    CornerRadius="12"
+                    FontAttributes="Bold"
+                    HeightRequest="44"/>
+
+            <!-- Contador -->
+            <Label Text="{Binding Contactos.Count, StringFormat='{0} contactos encontrados'}"
+                   FontSize="13"
+                   TextColor="#888"
+                   HorizontalOptions="Center"/>
+
+            <!-- CollectionView -->
+            <CollectionView ItemsSource="{Binding Contactos}"
+                            SelectionMode="Single"
+                            SelectedItem="{Binding ContactoSeleccionado}">
+
+                <CollectionView.ItemTemplate>
+                    <DataTemplate>
+                        <Border Margin="0,5"
+                                BackgroundColor="White"
+                                StrokeShape="RoundRectangle 14"
+                                Stroke="#e0e0e0"
+                                StrokeThickness="1"
+                                Padding="14">
+                            <Grid ColumnDefinitions="52,*" ColumnSpacing="14">
+
+                                <!-- Avatar circular -->
+                                <Border Grid.Column="0"
+                                        WidthRequest="48"
+                                        HeightRequest="48"
+                                        StrokeShape="RoundRectangle 24"
+                                        StrokeThickness="0"
+                                        BackgroundColor="#1a1a1a">
+                                    <Label Text="{Binding Avatar}"
+                                           FontSize="22"
+                                           FontAttributes="Bold"
+                                           TextColor="White"
+                                           HorizontalOptions="Center"
+                                           VerticalOptions="Center"/>
+                                </Border>
+
+                                <!-- Info del contacto -->
+                                <VerticalStackLayout Grid.Column="1" Spacing="4" VerticalOptions="Center">
+                                    <Label Text="{Binding Nombre}"
+                                           FontSize="17"
+                                           FontAttributes="Bold"
+                                           TextColor="#1a1a1a"/>
+                                    <Label Text="{Binding Telefono}"
+                                           FontSize="13"
+                                           TextColor="#888"/>
+                                    <Label Text="{Binding Email}"
+                                           FontSize="13"
+                                           TextColor="#555"/>
+                                </VerticalStackLayout>
+
+                            </Grid>
+                        </Border>
+                    </DataTemplate>
+                </CollectionView.ItemTemplate>
+
+                <!-- Mensaje cuando no hay resultados -->
+                <CollectionView.EmptyView>
+                    <VerticalStackLayout Padding="30" Spacing="10" VerticalOptions="Center">
+                        <Label Text="No se encontraron contactos"
+                               FontSize="16"
+                               HorizontalOptions="Center"
+                               TextColor="#aaa"/>
+                    </VerticalStackLayout>
+                </CollectionView.EmptyView>
+
+            </CollectionView>
+        </StackLayout>
+    </Grid>
+</ContentPage>
